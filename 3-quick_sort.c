@@ -7,14 +7,15 @@
  * @a: index of the first element
  * @b: index of the second element
  *
- * Description: nothing is swapped, and nothing is printed,
- * when both indexes are the same.
+ * Description: nothing is swapped, and nothing is printed, when the two
+ * elements are equal, because swapping them would change nothing. This
+ * includes the case where both indexes are the same.
  */
 void quick_swap(int *array, size_t size, size_t a, size_t b)
 {
 	int tmp;
 
-	if (a == b)
+	if (array[a] == array[b])
 		return;
 	tmp = array[a];
 	array[a] = array[b];
